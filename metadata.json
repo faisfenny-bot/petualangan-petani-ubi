@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Petani Ubi",
+  "description": "Multimedia Pembelajaran Interaktif berbasis web 3D untuk mata pelajaran Prakarya SMP Kelas VII tentang budidaya tanaman ubi jalar secara mandiri, kreatif, dan peduli lingkungan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
